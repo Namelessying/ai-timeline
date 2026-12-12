@@ -21,12 +21,14 @@
     'x-ai/': { company: 'xAI', provider: 'xai', type: 'global' },
     'mistralai/': { company: 'Mistral AI', provider: 'mistral', type: 'global' },
     'nvidia/': { company: 'NVIDIA', provider: 'nvidia', type: 'global' },
+    'thinkingmachines/': { company: 'Thinking Machines', provider: 'thinking-machines', type: 'global' },
     'deepseek/': { company: 'DeepSeek', provider: 'deepseek', type: 'china' },
     'qwen/': { company: '阿里通义', provider: 'qianwen', type: 'china' },
     'z-ai/': { company: '智谱AI (Z.ai)', provider: 'z-ai', type: 'china' },
     'moonshotai/': { company: '月之暗面', provider: 'moonshot', type: 'china' },
     'minimax/': { company: 'MiniMax', provider: 'minimax', type: 'china' },
     'bytedance/': { company: '字节跳动', provider: 'bytedance', type: 'china' },
+    'bytedance-seed/': { company: '字节跳动', provider: 'bytedance', type: 'china' },
     'baidu/': { company: '百度', provider: 'baidu', type: 'china' },
     'tencent/': { company: '腾讯混元', provider: 'tencent', type: 'china' },
     'stepfun/': { company: '阶跃星辰', provider: 'stepfun', type: 'china' },
@@ -647,7 +649,7 @@
         .sort((a, b) => b.date.localeCompare(a.date));
 
       smResTitle.textContent = `匹配模型（共${hits.length}款，点击直接定位到时间轴）`;
-      smResults.innerHTML = hits.slice(0, 40).map(m => `
+      smResults.innerHTML = hits.slice(0, 80).map(m => `
         <button type="button" class="tl2-res-row" data-locate-id="${esc(m.id)}">
           <div class="tl2-res-left">
             ${iconHtml(m.provider, m.company)}

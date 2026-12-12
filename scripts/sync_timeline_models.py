@@ -28,6 +28,8 @@ MODELS_DEV_PROVIDERS = {
     "zhipuai": ("智谱AI (Z.ai)", "z-ai", "china"),
     "moonshotai": ("月之暗面", "moonshot", "china"),
     "minimax": ("MiniMax", "minimax", "china"),
+    "volcengine": ("字节跳动", "bytedance", "china"),
+    "tencent-tokenhub": ("腾讯混元", "tencent", "china"),
     "stepfun": ("阶跃星辰", "stepfun", "china"),
     "xiaomi": ("小米", "xiaomi-mimo", "china"),
 }
@@ -41,12 +43,14 @@ OPENROUTER_PREFIXES = {
     "x-ai/": ("xAI", "xai", "global"),
     "mistralai/": ("Mistral AI", "mistral", "global"),
     "nvidia/": ("NVIDIA", "nvidia", "global"),
+    "thinkingmachines/": ("Thinking Machines", "thinking-machines", "global"),
     "deepseek/": ("DeepSeek", "deepseek", "china"),
     "qwen/": ("阿里通义", "qianwen", "china"),
     "z-ai/": ("智谱AI (Z.ai)", "z-ai", "china"),
     "moonshotai/": ("月之暗面", "moonshot", "china"),
     "minimax/": ("MiniMax", "minimax", "china"),
     "bytedance/": ("字节跳动", "bytedance", "china"),
+    "bytedance-seed/": ("字节跳动", "bytedance", "china"),
     "baidu/": ("百度", "baidu", "china"),
     "tencent/": ("腾讯混元", "tencent", "china"),
     "stepfun/": ("阶跃星辰", "stepfun", "china"),
@@ -62,11 +66,17 @@ NOISE_RE = re.compile(
     re.IGNORECASE,
 )
 
-# 防止第三方托管商混入 models.dev 的其他厂商目录（如 alibaba 托管 glm/kimi/deepseek）
+# 防止第三方托管商混入 models.dev 的其他厂商目录（如 alibaba/volcengine/tencent-tokenhub 托管他厂模型）
 CROSS_HOST_KEYWORDS = {
     "alibaba": ("glm", "kimi", "deepseek", "minimax", "claude", "gpt", "gemini"),
     "mistral": ("glm", "deepseek", "kimi", "qwen"),
     "thinkingmachines": ("qwen", "kimi", "deepseek", "glm", "nemotron", "llama"),
+}
+REQUIRED_KEYWORDS = {
+    "volcengine": ("doubao", "seed"),
+    "tencent-tokenhub": ("hunyuan", "hy3", "hy4", "hy-"),
+    "nvidia": ("nemotron", "switchyard"),
+    "thinkingmachines": ("inkling",),
 }
 
 MILESTONE_RE = re.compile(
@@ -136,6 +146,7 @@ def collect_live_candidates(cutoff_date: str) -> list[dict]:
         for pid, (company, provider, camp) in MODELS_DEV_PROVIDERS.items():
             pinfo = md.get(pid) or {}
             cross_ban = CROSS_HOST_KEYWORDS.get(pid, ())
+            req_kw = REQUIRED_KEYWORDS.get(pid, ())
             for mid, m in (pinfo.get("models") or {}).items():
                 rd = str(m.get("release_date") or "").strip()
                 if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", rd) or rd < cutoff_date:
@@ -145,6 +156,8 @@ def collect_live_candidates(cutoff_date: str) -> list[dict]:
                 if NOISE_RE.search(low):
                     continue
                 if cross_ban and any(b in low for b in cross_ban):
+                    continue
+                if req_kw and not any(k in low for k in req_kw):
                     continue
                 ctx = format_ctx((m.get("limit") or {}).get("context"))
                 open_w = bool(m.get("open_weights"))
