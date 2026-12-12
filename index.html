@@ -1,36 +1,26 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-skin="B" data-mode="light">
+<html lang="zh-CN" data-mode="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2022-2026 AI 旗舰模型发布时间轴</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>AI大模型时间轴｜2022–2026+ 全球与国产前沿模型演进</title>
+  <meta name="description" content="2022–2026+全球与国产前沿大模型双轨上下交错时间轴：按日用月分、按月用年分，支持书脊收缩、厂商与模型智能搜索、横向PK对比与自动实时同步。" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>
+    try {
+      const m = localStorage.getItem('tl2_mode');
+      if (m === 'dark' || m === 'light') document.documentElement.dataset.mode = m;
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="timeline-v2.css" />
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: var(--tl2-bg); }
+  </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h4l3-8 4 12 3-7h4"/></svg>
-      <div class="brand-text">
-        <div class="title">AI TIMELINE<span class="dot"></span></div>
-        <div class="subtitle">2022–2026 旗舰大模型纪元</div>
-      </div>
-    </div>
-    <div class="filters" id="filters">
-      <button class="active" data-filter="all">全部 (All)</button>
-      <button data-filter="global">国际 (Global)</button>
-      <button data-filter="china">国产 (China)</button>
-    </div>
-    <div class="actions">
-      <button id="theme-btn" aria-label="Toggle Theme">
-        <svg class="moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11z"/></svg>
-      </button>
-    </div>
-  </header>
-  <main>
-    <div class="timeline-container" id="timeline"></div>
-  </main>
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <div id="tl2-root" data-mode="standalone" data-icon-base="assets/providers/"></div>
+  <script src="timeline-data.js" defer></script>
+  <script src="timeline-view.js" defer></script>
 </body>
 </html>
