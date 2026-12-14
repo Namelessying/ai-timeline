@@ -1,6 +1,6 @@
 /* 2022–2026+ 全球与国产前沿大模型时间轴数据（由 scripts/sync_timeline_models.py 自动生成，请勿手改） */
 window.TIMELINE_META = {
-  "snapshotDate": "2026-12-12",
+  "snapshotDate": "2026-12-14",
   "sources": [
     "Curated Archive",
     "models.dev",
@@ -3998,5 +3998,33 @@ window.TIMELINE_MODELS = [
     "tag": "最新旗舰",
     "source": "live",
     "desc": "OpenAI最新一代Astra旗舰正式发布，进一步拉高超长程自主工程与数理推理上限。"
+  },
+  {
+    "id": "sync-deepseek-deepseekv4flash",
+    "date": "2026-12-14",
+    "model": "DeepSeek V4 Flash",
+    "company": "DeepSeek",
+    "provider": "deepseek",
+    "type": "china",
+    "tier": "major",
+    "context": "1.05M",
+    "openWeights": true,
+    "tag": "开源推理",
+    "source": "live",
+    "desc": "DeepSeek最新发布的开源推理模型，支持1.05M上下文窗口，由models.dev自动同步归档。"
+  },
+  {
+    "id": "sync-deepseek-deepseekv41flash1214",
+    "date": "2026-12-14",
+    "model": "DeepSeek V4.1 Flash 1214",
+    "company": "DeepSeek",
+    "provider": "deepseek",
+    "type": "china",
+    "tier": "major",
+    "context": "1.05M",
+    "openWeights": true,
+    "tag": "开源推理",
+    "source": "live",
+    "desc": "DeepSeek最新发布的开源推理模型，支持1.05M上下文窗口，由models.dev自动同步归档。"
   }
 ];
