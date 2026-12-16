@@ -4027,6 +4027,20 @@
       "desc": "DeepSeek最新发布的开源推理模型，支持1.05M上下文窗口，由models.dev自动同步归档。"
     },
     {
+      "id": "sync-qianwen-qwen38flashnext",
+      "date": "2026-12-15",
+      "model": "Qwen3.8 Flash Next",
+      "company": "阿里通义",
+      "provider": "qianwen",
+      "type": "china",
+      "tier": "major",
+      "context": "262K",
+      "openWeights": true,
+      "tag": "实时同步",
+      "source": "live",
+      "desc": "阿里通义最新上线前沿型号，支持262K上下文窗口，由OpenRouter实时目录自动发现归档。"
+    },
+    {
       "id": "sync-bytedance-seed22turbo",
       "date": "2026-12-15",
       "model": "Seed 2.2 Turbo",
