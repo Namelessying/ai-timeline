@@ -1,6 +1,6 @@
 /* 2022–2026+ 全球与国产前沿大模型时间轴数据（由 scripts/sync_timeline_models.py 自动生成，请勿手改） */
 window.TIMELINE_META = {
-  "snapshotDate": "2026-12-18",
+  "snapshotDate": "2026-12-19",
   "sources": [
     "Curated Archive",
     "models.dev",
@@ -4082,5 +4082,19 @@ window.TIMELINE_MODELS = [
     "tag": "开源推理",
     "source": "live",
     "desc": "Mistral AI最新发布的开源推理模型，支持1.05M上下文窗口，由models.dev自动同步归档。"
+  },
+  {
+    "id": "sync-google-geminihelium",
+    "date": "2026-12-18",
+    "model": "Gemini Helium",
+    "company": "Google DeepMind",
+    "provider": "google",
+    "type": "global",
+    "tier": "major",
+    "context": "1.05M",
+    "openWeights": false,
+    "tag": "深度思考",
+    "source": "live",
+    "desc": "Google DeepMind最新发布的旗舰推理模型，支持1.05M上下文窗口，由models.dev自动同步归档。"
   }
 ];
