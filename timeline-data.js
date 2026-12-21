@@ -1,6 +1,6 @@
 /* 2022–2026+ 全球与国产前沿大模型时间轴数据（由 scripts/sync_timeline_models.py 自动生成，请勿手改） */
 window.TIMELINE_META = {
-  "snapshotDate": "2026-12-20",
+  "snapshotDate": "2026-12-12",
   "sources": [
     "Curated Archive",
     "models.dev",
