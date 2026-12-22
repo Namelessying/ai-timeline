@@ -1,6 +1,6 @@
 {
   "meta": {
-    "snapshotDate": "2026-12-12",
+    "snapshotDate": "2026-12-22",
     "sources": [
       "Curated Archive",
       "models.dev",
@@ -4109,6 +4109,34 @@
       "tag": "实时同步",
       "source": "live",
       "desc": "Meta最新上线前沿型号，支持1.05M上下文窗口，由OpenRouter实时目录自动发现归档。"
+    },
+    {
+      "id": "sync-anthropic-claudeopus56",
+      "date": "2026-12-21",
+      "model": "Claude Opus 5.6",
+      "company": "Anthropic",
+      "provider": "anthropic",
+      "type": "global",
+      "tier": "milestone",
+      "context": "1M",
+      "openWeights": false,
+      "tag": "深度思考",
+      "source": "live",
+      "desc": "Anthropic最新发布的旗舰推理模型，支持1M上下文窗口，由models.dev自动同步归档。"
+    },
+    {
+      "id": "sync-anthropic-claudesonnet56",
+      "date": "2026-12-21",
+      "model": "Claude Sonnet 5.6",
+      "company": "Anthropic",
+      "provider": "anthropic",
+      "type": "global",
+      "tier": "milestone",
+      "context": "1M",
+      "openWeights": false,
+      "tag": "深度思考",
+      "source": "live",
+      "desc": "Anthropic最新发布的旗舰推理模型，支持1M上下文窗口，由models.dev自动同步归档。"
     }
   ]
 }
