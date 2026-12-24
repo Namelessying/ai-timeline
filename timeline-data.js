@@ -1,6 +1,6 @@
 /* 2022–2026+ 全球与国产前沿大模型时间轴数据（由 scripts/sync_timeline_models.py 自动生成，请勿手改） */
 window.TIMELINE_META = {
-  "snapshotDate": "2026-12-12",
+  "snapshotDate": "2026-12-24",
   "sources": [
     "Curated Archive",
     "models.dev",
@@ -4138,5 +4138,19 @@ window.TIMELINE_MODELS = [
     "tag": "深度思考",
     "source": "live",
     "desc": "Anthropic最新发布的旗舰推理模型，支持1M上下文窗口，由models.dev自动同步归档。"
+  },
+  {
+    "id": "sync-tencent-hy41flash",
+    "date": "2026-12-24",
+    "model": "Hy4.1 flash",
+    "company": "腾讯混元",
+    "provider": "tencent",
+    "type": "china",
+    "tier": "milestone",
+    "context": "1.05M",
+    "openWeights": false,
+    "tag": "实时同步",
+    "source": "live",
+    "desc": "腾讯混元最新上线前沿型号，支持1.05M上下文窗口，由OpenRouter实时目录自动发现归档。"
   }
 ];
