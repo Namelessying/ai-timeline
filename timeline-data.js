@@ -1,6 +1,6 @@
 /* 2022–2026+ 全球与国产前沿大模型时间轴数据（由 scripts/sync_timeline_models.py 自动生成，请勿手改） */
 window.TIMELINE_META = {
-  "snapshotDate": "2026-12-12",
+  "snapshotDate": "2026-12-26",
   "sources": [
     "Curated Archive",
     "models.dev",
@@ -4152,5 +4152,19 @@ window.TIMELINE_MODELS = [
     "tag": "实时同步",
     "source": "live",
     "desc": "腾讯混元最新上线前沿型号，支持1.05M上下文窗口，由OpenRouter实时目录自动发现归档。"
+  },
+  {
+    "id": "sync-moonshot-kimik32flash",
+    "date": "2026-12-25",
+    "model": "Kimi K3.2 Flash",
+    "company": "月之暗面",
+    "provider": "moonshot",
+    "type": "china",
+    "tier": "milestone",
+    "context": "1.05M",
+    "openWeights": false,
+    "tag": "实时同步",
+    "source": "live",
+    "desc": "月之暗面最新上线前沿型号，支持1.05M上下文窗口，由OpenRouter实时目录自动发现归档。"
   }
 ];
